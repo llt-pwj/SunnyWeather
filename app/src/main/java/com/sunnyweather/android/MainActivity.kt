@@ -16,7 +16,6 @@ import com.sunnyweather.android.ui.theme.SunnyWeatherTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         enableEdgeToEdge()
         setContent {
             SunnyWeatherTheme {
